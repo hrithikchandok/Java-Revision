@@ -1,0 +1,42 @@
+@startuml
+title Observer Design Pattern - Template
+
+interface Subject {
+  +registerObserver(o : Observer)
+  +removeObserver(o : Observer)
+  +notifyObservers()
+}
+
+interface Observer {
+  +update(data)
+}
+
+class ConcreteSubject {
+  -observers : List
+  -state
+  +registerObserver(o : Observer)
+  +removeObserver(o : Observer)
+  +notifyObservers()
+  +getState()
+  +setState(state)
+}
+
+class ConcreteObserver {
+  -subject : Subject
+  -state
+  +update(data)
+}
+
+Subject <|.. ConcreteSubject
+Observer <|.. ConcreteObserver
+
+ConcreteSubject o--> "0*" Observer : observers
+ConcreteObserver --> Subject : subject
+
+note right of ConcreteSubject
+  On setState():
+  call notifyObservers(),
+  which invokes update()
+  on every registered Observer.
+end note
+@enduml

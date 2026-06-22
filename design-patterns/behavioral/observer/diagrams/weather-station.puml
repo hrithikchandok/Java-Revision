@@ -1,0 +1,66 @@
+@startuml
+title Observer Pattern - Weather Station
+
+interface Subject {
+  +registerObserver(o : Observer)
+  +removeObserver(o : Observer)
+  +notifyObservers(temperature : float, humidity : float, pressure : float)
+}
+
+interface Observer {
+  +update(temperature : float, humidity : float, pressure : float)
+}
+
+interface Display {
+  +display()
+}
+
+class WeatherData {
+  -temperature : float
+  -humidity : float
+  -pressure : float
+  -observers : List<Observer>
+  +registerObserver(o : Observer)
+  +removeObserver(o : Observer)
+  +notifyObservers(temperature, humidity, pressure)
+  +setMeasurements(temperature, humidity, pressure)
+}
+
+class WeatherDataDisplay {
+  -temperature : float
+  -humidity : float
+  -pressure : float
+  +display()
+  +update(temperature, humidity, pressure)
+}
+
+class DigitalDisplay {
+  -temperature : float
+  -humidity : float
+  -pressure : float
+  +display()
+  +update(temperature, humidity, pressure)
+}
+
+class Main {
+  +main(args : String[])
+}
+
+Subject <|.. WeatherData
+Observer <|.. WeatherDataDisplay
+Display  <|.. WeatherDataDisplay
+Observer <|.. DigitalDisplay
+Display  <|.. DigitalDisplay
+
+WeatherData o--> "0..*" Observer : observers
+Main ..> WeatherData
+Main ..> WeatherDataDisplay
+Main ..> DigitalDisplay
+
+note right of WeatherData
+  setMeasurements() stores state
+  then calls notifyObservers(),
+  which invokes update() on every
+  registered Observer.
+end note
+@enduml

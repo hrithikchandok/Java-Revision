@@ -1,0 +1,31 @@
+# ─── Build output ───────────────────────────────
+out/
+build/
+bin/
+target/
+*.class
+
+# ─── IntelliJ / IDE ─────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.eclipse/
+.settings/
+.project
+.classpath
+
+# ─── OS noise ───────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Rendered diagrams are committed on purpose; ──
+#     ignore stray PlantUML temp output only.
+*.puml.png
+
+# ─── Claude Code local settings ─────────────────
+.claude/settings.local.json
+
+# ─── Logs / misc ────────────────────────────────
+*.log
