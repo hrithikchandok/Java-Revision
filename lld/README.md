@@ -8,7 +8,7 @@ extension points) and a single runnable `.java` file.
 
 | Problem | Patterns / Concepts | Status |
 |---------|---------------------|--------|
-| [Parking Lot](parking-lot/) | Enums, abstract base, smallest-fit allocation, Strategy seam | ✅ |
+| [Parking Lot](parkinglot/) | Enums, abstract base, smallest-fit allocation, Strategy seam | ✅ |
 
 ## How to Approach Any LLD Problem
 

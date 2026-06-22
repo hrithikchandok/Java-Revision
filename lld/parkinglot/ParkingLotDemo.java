@@ -1,3 +1,5 @@
+package lld.parkinglot;
+
 /*
  * Parking Lot — Low Level Design.
  *

@@ -1,3 +1,5 @@
+package designpatterns.creational.singleton;
+
 /*
  * Singleton Design Pattern — six ways to build one in Java.
  *

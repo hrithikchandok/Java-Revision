@@ -48,7 +48,7 @@ Every pattern folder has:
 
 ```bash
 # Java 11+ runs a single source file directly — no compile step.
-java design-patterns/creational/singleton/SingletonDemo.java
+java designpatterns/creational/singleton/SingletonDemo.java
 ```
 
 > Coming next: Builder, Adapter, Strategy, Command, Proxy, Facade, Template Method.

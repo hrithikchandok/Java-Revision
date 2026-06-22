@@ -10,13 +10,13 @@ to most powerful. Knowing the difference is a common interview question.
 
 | Variant | What it builds | OCP-friendly? | Folder |
 |---------|----------------|---------------|--------|
-| Simple Factory | one product, chosen by `if/else` | ❌ edit to extend | `simple-factory/` |
-| Factory Method | one product, chosen by **subclass** | ✅ add a subclass | `factory-method/` |
-| Abstract Factory | a **family** of related products | ✅ add a factory | `abstract-factory/` |
+| Simple Factory | one product, chosen by `if/else` | ❌ edit to extend | `simplefactory/` |
+| Factory Method | one product, chosen by **subclass** | ✅ add a subclass | `factorymethod/` |
+| Abstract Factory | a **family** of related products | ✅ add a factory | `abstractfactory/` |
 
 ---
 
-## 1. Simple Factory (`simple-factory/`)
+## 1. Simple Factory (`simplefactory/`)
 
 Not a real GoF pattern — just a helper class with a `create()` method holding a
 `switch`/`if-else`.
@@ -29,7 +29,7 @@ Vehicle v = factory.createVehicle("CAR");
 violates the **Open/Closed Principle** (open for extension, closed for
 modification). Good enough for small, stable type sets.
 
-## 2. Factory Method (`factory-method/`)
+## 2. Factory Method (`factorymethod/`)
 
 > Define an interface for creating an object, but let **subclasses decide** which
 > class to instantiate.
@@ -47,7 +47,7 @@ king.orderBurger("Chicken");
 never touch existing factories. The base class owns the *process*; subclasses own
 the *creation*.
 
-## 3. Abstract Factory (`abstract-factory/`)
+## 3. Abstract Factory (`abstractfactory/`)
 
 > Provide an interface for creating **families of related objects** without
 > specifying their concrete classes.

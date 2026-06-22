@@ -23,34 +23,34 @@ No clutter, no half-finished experiments — just the stuff worth revising.
 
 ```
 Java-Revision/
-├── core-java/              # Language fundamentals + cheat-sheets
-├── design-patterns/        # GoF patterns, grouped by category
+├── corejava/              # Language fundamentals + cheat-sheets
+├── designpatterns/        # GoF patterns, grouped by category
 │   ├── creational/         #   Singleton, Factory (Simple/Method/Abstract)
 │   ├── structural/         #   Decorator
 │   └── behavioral/         #   Observer
 ├── lld/                    # Low Level Design problems
-│   └── parking-lot/
+│   └── parkinglot/
 └── tools/                  # Helper scripts (UML rendering)
 ```
 
 ## 🗺️ Contents
 
-### 🎨 Design Patterns → [`design-patterns/`](design-patterns/)
+### 🎨 Design Patterns → [`designpatterns/`](designpatterns/)
 
 | Pattern | Category | Theory | Code |
 |---------|----------|--------|------|
-| [Singleton](design-patterns/creational/singleton/) | Creational | [📖](design-patterns/creational/singleton/README.md) | `SingletonDemo.java` |
-| [Factory](design-patterns/creational/factory/) (Simple · Method · Abstract) | Creational | [📖](design-patterns/creational/factory/README.md) | 3 demos |
-| [Decorator](design-patterns/structural/decorator/) | Structural | [📖](design-patterns/structural/decorator/README.md) | `DecoratorDemo.java` |
-| [Observer](design-patterns/behavioral/observer/) | Behavioral | [📖](design-patterns/behavioral/observer/README.md) | `ObserverDemo.java` |
+| [Singleton](designpatterns/creational/singleton/) | Creational | [📖](designpatterns/creational/singleton/README.md) | `SingletonDemo.java` |
+| [Factory](designpatterns/creational/factory/) (Simple · Method · Abstract) | Creational | [📖](designpatterns/creational/factory/README.md) | 3 demos |
+| [Decorator](designpatterns/structural/decorator/) | Structural | [📖](designpatterns/structural/decorator/README.md) | `DecoratorDemo.java` |
+| [Observer](designpatterns/behavioral/observer/) | Behavioral | [📖](designpatterns/behavioral/observer/README.md) | `ObserverDemo.java` |
 
 ### 🏗️ Low Level Design → [`lld/`](lld/)
 
 | Problem | Theory | Code |
 |---------|--------|------|
-| [Parking Lot](lld/parking-lot/) | [📖](lld/parking-lot/README.md) | `ParkingLotDemo.java` |
+| [Parking Lot](lld/parkinglot/) | [📖](lld/parkinglot/README.md) | `ParkingLotDemo.java` |
 
-### 📚 Core Java → [`core-java/`](core-java/)
+### 📚 Core Java → [`corejava/`](corejava/)
 
 Fundamentals, cheat-sheets, and small examples (OOP, collections, concurrency…).
 
@@ -60,8 +60,8 @@ Everything is a single self-contained file. With **Java 11+** you can run any
 example directly — no build step:
 
 ```bash
-java design-patterns/creational/singleton/SingletonDemo.java
-java lld/parking-lot/ParkingLotDemo.java
+java designpatterns/creational/singleton/SingletonDemo.java
+java lld/parkinglot/ParkingLotDemo.java
 ```
 
 Each file has a `Run:` line in its header comment.

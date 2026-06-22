@@ -1,3 +1,5 @@
+package designpatterns.behavioral.observer;
+
 /*
  * Observer Design Pattern — one-to-many dependency. When the Subject's
  * state changes, every registered Observer is notified automatically.

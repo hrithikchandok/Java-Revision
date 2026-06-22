@@ -1,3 +1,5 @@
+package designpatterns.structural.decorator;
+
 /*
  * Decorator Design Pattern — wrap an object to add behaviour at runtime
  * without touching its class or exploding into a subclass per combination.

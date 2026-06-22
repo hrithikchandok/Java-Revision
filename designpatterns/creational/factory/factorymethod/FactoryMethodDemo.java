@@ -1,3 +1,5 @@
+package designpatterns.creational.factory.factorymethod;
+
 /*
  * Factory Method Pattern — define a creator interface with an abstract
  * createX() method; let each subclass decide which concrete product to build.

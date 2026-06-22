@@ -1,3 +1,5 @@
+package designpatterns.creational.factory.simplefactory;
+
 /*
  * Simple Factory (a.k.a. Static Factory) — NOT a GoF pattern, but the
  * starting point everyone writes first.
@@ -5,7 +7,7 @@
  * One factory class owns a big if/else that news up the right product.
  * Drawback: every new product type forces you to EDIT createVehicle(),
  * which violates the Open/Closed Principle. The Factory Method pattern
- * fixes this — see ../factory-method.
+ * fixes this — see ../factorymethod.
  *
  * Run: java SimpleFactoryDemo.java
  */

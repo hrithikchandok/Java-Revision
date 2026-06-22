@@ -1,3 +1,5 @@
+package corejava.basics;
+
 /*
  * Varargs (variable arguments) — pass any number of args of one type.
  *
